@@ -2,7 +2,7 @@
 
 Web application for the Eisenhower Matrix to organize tasks by priority and urgency.
 
-**Production URL**: https://focus.letmiko.app
+**Status**: abandoned on 2026-12-29, no production instance
 
 ## Stack
 
@@ -258,7 +258,7 @@ GitHub Actions workflows in `.github/workflows/`:
 
 Deployed on Railway with auto-deploy from GitHub (`main` branch).
 
-- **URL**: https://focus.letmiko.app
+- **URL**: none, the Railway project was deleted on 2026-12-29
 - **Config**: `railway.toml` (Dockerfile builder, health check on `/api/health`)
 - **Volume**: `/app/data` for SQLite persistence
 - **Email**: Resend API (HTTPS, works on all Railway plans)
@@ -268,7 +268,7 @@ Environment variables on Railway:
 - `PORT=3080`
 - `DATA_DIR=/app/data`
 - `TRUST_PROXY=1`
-- `APP_BASE_URL=https://focus.letmiko.app`
+- `APP_BASE_URL=https://focus.example.com`
 - `RESEND_API_KEY` - Resend API key
 - `MAIL_FROM` - Sender email address
 
@@ -293,7 +293,7 @@ services:
       - eisenhower-data:/app/data
     environment:
       - NODE_ENV=production
-      - APP_BASE_URL=https://focus.letmiko.app
+      - APP_BASE_URL=https://focus.example.com
       - RESEND_API_KEY=${RESEND_API_KEY}
       - MAIL_FROM=${MAIL_FROM}
     restart: unless-stopped

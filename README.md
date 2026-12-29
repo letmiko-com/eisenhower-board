@@ -2,7 +2,7 @@
 
 A free, open-source web application to organize your tasks using the [Eisenhower Matrix](https://en.wikipedia.org/wiki/Time_management#The_Eisenhower_Method) — a productivity method that helps you prioritize by sorting tasks into four quadrants based on urgency and importance.
 
-**Use it now at [focus.letmiko.app](https://focus.letmiko.app)** — no install required, just sign in with your email.
+> **This project is no longer maintained.** The hosted version was shut down on December 29, 2026. The code stays available under its license, and you can still host it yourself.
 
 |  |  |
 |:---:|:---:|
